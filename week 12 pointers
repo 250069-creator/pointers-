@@ -1,0 +1,130 @@
+// #include <iostream>
+// using namespace std;
+// problem 1
+// int findMax(int *arr, int size) {
+//     int maxValue = *arr;
+//     for (int i = 1; i <size; ++i) {
+//         if (*(arr+i ) > maxValue) maxValue= *(arr +i);
+//     }
+//     return maxValue;
+// }
+// int main() {
+//     int heights[] = {150, 165, 172, 160, 180};
+//     int size = sizeof(heights)/sizeof(heights[0]);
+//     int maxHeight = findMax(heights, size);
+//     cout << "maximum height: " << maxHeight << endl;
+//     return 0;
+// }
+
+// Problem 2
+// int main() {
+//     int a, b;
+//     cout << "Enter a: "; cin >> a;
+//     cout << "Enter b: "; cin >> b;
+//     int *ptrA = &a;
+//     int *ptrB = &b;
+//     cout  << *ptrA << endl;
+//     cout << *ptrB << endl;
+//     return 0;
+// }
+
+// Problem  3
+// int main () {
+//     int n; cout << " Enter the number of data :"; cin >> n;
+//     int arr[n];
+//     for (int i = 0; i < n; i++) {
+//         cin >> arr[i];
+//     }
+//     int *ptrMax=&arr[0];
+//     for (int i = 1; i < n; i++) {
+//         if (arr[i] > *ptrMax) {
+//             *ptrMax = arr[i];
+//         }
+//     }
+//     cout << *ptrMax << endl;
+//     return 0;
+// }
+
+// Problem 4
+// int main() {
+//     int a=10,b=5,c=8;
+//     float d=32.3;
+//     cout << a * b << " ";
+//     cout << a + b - c + 5 + 0 << " ";
+//     cout << d << " ";
+//     cout <<b+3;
+//     return 0;
+// }
+
+// Problem 5
+// int main() {
+//     int arr[10]={ 11, 45, 78, 2, 45, 43, 21, 90, 13, 32};
+//     int *ptrA=arr;
+//     for (int i = 0; i < 10; i++) {
+//         cout << (ptrA+i) << " " << *(ptrA +i) << endl;
+//     }
+//     return 0;
+// }
+
+// Problem 6
+// int main() {
+//     int message = 42;
+//     int *ptr = &message;
+//     cout << *ptr << endl;
+//     return 0;
+// }
+
+// Problem 7
+// float calculateAverage(int *arr, int size) {
+//     float sum = 0;
+//     for (int i = 0; i < size; i++) sum += arr[i];
+//     return sum / size;
+// }
+// int main() {
+//     int scores[]={88,76,90,85,92};
+//     int size = sizeof(scores)/sizeof(scores[0]);
+//     float average = calculateAverage(scores, size);
+//     cout << "average score = " << average << endl;
+// }
+
+// Problem 8
+// int main() {
+//     int trasures[]={10, 20, 30, 40, 50};
+//     int size = sizeof(trasures)/sizeof(trasures[0]);
+//     int *ptr=trasures;
+//     ptr = ptr + (size-1);
+//     cout << *ptr;
+// }
+
+// Problem 9
+// int main() {
+//     int score = 75;
+//     int *ptr = &score;
+//     cout << *ptr<<endl;
+//     *ptr = *ptr+10;
+//     cout << *ptr<<endl;
+//     return 0;
+// }
+
+//Problem 10
+// void reverseArray( int *arr, int size) {
+//     int *start = arr;
+//     int * last = arr + size - 1;
+//     while ( start < last) {
+//         int temp = *start;
+//         *start = *last;
+//         *last = temp;
+//         start++;
+//         last--;
+//     }
+// }
+// int main() {
+//     int numbers[]={ 1,2,3,4,5};
+//     int size = sizeof(numbers)/sizeof(numbers[0]);
+//     for (int i = 0; i < size; i++)
+//         cout << numbers[i] << "  ";
+//     cout << endl;
+//         reverseArray(numbers, size);
+//         for (int i = 0; i < size; i++) cout << numbers[i] << "  ";
+//     return 0;
+// }
